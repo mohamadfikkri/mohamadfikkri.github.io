@@ -43,3 +43,35 @@
     transition: transform 0.2s ease;
 }
 
+
+/* FINAL FIX: Dashboard previews */
+
+.project-card .project-visual:has(.dashboard-image) {
+    height: 250px !important;
+    min-height: 250px !important;
+    padding: 20px !important;
+    overflow: hidden !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    background: #182b40 !important;
+}
+
+.project-card .dashboard-link {
+    display: flex !important;
+    width: 100% !important;
+    height: 100% !important;
+    align-items: center !important;
+    justify-content: center !important;
+    overflow: hidden !important;
+}
+
+.project-card .dashboard-image {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: 100% !important;
+    max-height: 100% !important;
+    object-fit: contain !important;
+    object-position: center !important;
+}
